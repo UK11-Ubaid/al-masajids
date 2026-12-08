@@ -33,8 +33,8 @@
   "fr": {
     "name": "Faiz-E-Raza",
     "Fajr": {
-      "Adhan": "04:10",
-      "Iqamah": "04:30"
+      "Adhan": "03:55",
+      "Iqamah": "04:15"
     },
     "Zuhr": {
       "Adhan": "12:55",
@@ -45,12 +45,12 @@
       "Iqamah": "17:15"
     },
     "Maghrib": {
-      "Adhan": "18:53",
-      "Iqamah": "18:57"
+      "Adhan": "18:55",
+      "Iqamah": "18:59"
     },
     "Esha": {
-      "Adhan": "20:20",
-      "Iqamah": "20:35"
+      "Adhan": "20:30",
+      "Iqamah": "20:45"
     },
     "Jummah": {
       "Adhan": "12:20",
